@@ -1,0 +1,8 @@
+{
+  "description": "Epic Steam免费游戏已领未领到期提醒",
+  "entry": "client/dist/index.html",
+  "name": "免费游戏领取追踪",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "free-games"
+}

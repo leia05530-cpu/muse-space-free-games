@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #edf0f8;
+  --surface: #ffffff;
+  --surface2: #e3e8f5;
+  --text: #131a2e;
+  --dim: #5b6785;
+  --border: #d3daee;
+  --accent: #0a9d6e;
+  --on-accent: #ffffff;
+  --warn: #b96f00;
+  --danger: #d92d40;
+  --hero-bg: #0b0f1a;
+  --hero-text: #eef2ff;
+  --hero-dim: #93a0bd;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0f1a;
+    --surface: #141b2d;
+    --surface2: #1b2439;
+    --text: #eef2ff;
+    --dim: #93a0bd;
+    --border: #24304d;
+    --accent: #2ee6a8;
+    --on-accent: #04241a;
+    --warn: #ffb340;
+    --danger: #ff5c6c;
+    --hero-bg: #111a30;
+  }
+}
+
+body {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
